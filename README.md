@@ -1,6 +1,6 @@
 # Olá 👋, sou o João Pedro!
 
-Sou estudante do 3º período de **Engenharia de Software (PUCPR)**, com formação técnica prévia em informática pelo IFPR. Atualmente, sou bolsista de iniciação tecnológica (PIBITI) e busco uma oportunidade de estágio.
+Sou estudante do 4º período de **Engenharia de Software (PUCPR)**, com formação técnica prévia em informática pelo IFPR. Atualmente, sou bolsista de iniciação tecnológica (PIBITI) e busco uma oportunidade de estágio.
 
 Meu foco não é apenas escrever código, mas entender a engenharia por trás do software. Valorizo uma base técnica sólida na construção de sistemas lógicos, modelagem de dados e resolução de problemas estruturais.
 
