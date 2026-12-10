@@ -1,9 +1,12 @@
-# Olá 👋, sou o João Pedro!
+# Oi, sou o João Pedro 👋
 
-Sou estudante do 4º período de **Engenharia de Software na PUCPR** e técnico em Informática pelo **IFPR**. Hoje divido minha rotina entre a faculdade, projetos práticos de arquitetura de sistemas e minha pesquisa de iniciação tecnológica (**PIBITI/CNPq**).
+Estudo Engenharia de Software na PUCPR (4º período) e sou técnico em Informática pelo IFPR.
 
-Gosto de entender como as coisas funcionam por baixo do capô antes de sair empilhando biblioteca pronta. Curto resolver problemas estruturais de verdade: desde modelar um banco de dados do zero e escrever a lógica pura no backend até fazer um microcontrolador conversar com sensores no mundo físico. No momento, busco uma oportunidade de **estágio** para levar essa bagagem para um time de desenvolvimento.
+Além das aulas, desenvolvo uma pesquisa de iniciação tecnológica pelo PIBITI/CNPq e faço projetos por conta própria. Os que mais me interessam são os de backend e banco de dados, e também os que envolvem microcontroladores e sensores.
 
+Prefiro entender o que uma biblioteca faz antes de usar, e muitas vezes acabo implementando uma versão simples só para aprender.
+
+**Estou procurando estágio em desenvolvimento.** Se você tem uma vaga ou quer trocar uma ideia, fico feliz em conversar.
 ---
 
 ## 🌐 Conecte-se
